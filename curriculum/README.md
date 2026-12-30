@@ -4,7 +4,6 @@
 **FREE program.** No fee. Learn from extremely scratch to intermediate in 30 days.
 
 **Start: Monday 4 January 2027 → Tuesday 2 February 2027** (30 days)
-> Note: 5 Jan 2027 is a Tuesday, so the Monday start is 4 Jan.
 
 ## Who this is for
 Absolute beginners, students, IT/network switchers, SOC aspirants. No prior cybersecurity needed. Simple English. One topic a day, one practical a day.
@@ -14,7 +13,6 @@ Absolute beginners, students, IT/network switchers, SOC aspirants. No prior cybe
 - **2:30pm IST** — presenter video (hook + teaching + practical demo) when recording is ready
 - **7:30pm IST** — quiz Stories (Q1 from today's topic, Q2 from news/protection)
 - **8:30pm IST** — GitHub lab updated (hands-on, answers explained)
-- Hook rule: first line is a question/shock/stat a non-technical person understands; teaching underneath is technical and honest. Save/share prompt + comment question + DM SOC close on every post.
 
 ## Mapping with existing Cyber Fundamentals (no duplication)
 - Day 1 IP Address already posted 30 Dec 2026; Day 2 DNS lab already live on GitHub. In this 1-month run they are **re-taught as Day 1–2 with the lab pack** (learners who missed December join cleanly); existing posts/labs are linked, not duplicated.
