@@ -4,7 +4,6 @@
 **FREE program.** No fee. Learn from extremely scratch to intermediate in 30 days.
 
 **Start: Monday 4 January 2027 → Tuesday 2 February 2027** (30 days)
-> Note: 5 Jan 2027 is a Tuesday, so the Monday start is 4 Jan.
 
 ## Who this is for
 Absolute beginners, students, IT/network switchers, SOC aspirants. No prior cybersecurity needed. Simple English. One topic a day, one practical a day.
