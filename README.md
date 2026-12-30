@@ -1,4 +1,4 @@
-# Cyber Lab Pack — Cyberwithsaif
+# Intro to Security — Cyberwithsaif
 
 # Cyberwithsaif
 **@cyberwithsaif** · DM **SOC** to enquire · **Free 1-month cybersecurity program** (scratch → intermediate)
